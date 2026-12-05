@@ -32,23 +32,24 @@
     .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;background:var(--olive);color:var(--white);padding:13px 22px;border-radius:2px;font-size:12px;letter-spacing:.08em;transition:.2s}
     .nav-cta:hover,.button:hover{background:var(--charcoal);transform:translateY(-1px)}
     .menu{display:none;background:none;border:0;color:var(--charcoal);font:inherit;font-size:24px}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:6%;padding:78px 0 90px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:6%;padding:78px 0 90px}
     .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);font-weight:600}
     h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.18;margin:0}
     h1{font-size:clamp(46px,5.4vw,72px);max-width:650px;margin:22px 0}
     h1 em,h2 em{color:var(--olive);font-weight:400}
-    .hero-copy{font-size:17px;max-width:520px;color:#60665F;margin:0 0 30px}
+    .hero-copy{font-size:16px;line-height:1.6;max-width:620px;color:#60665F;margin:0 0 30px}
     .micro{font-size:11px;letter-spacing:.08em;color:#73796F;margin-top:20px}
     .hero-art{min-height:475px;position:relative;display:flex;align-items:center;justify-content:center}
     .orb{width:min(410px,88%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 36%,#F8F5ED 0 13%,#D9D9CB 14% 35%,#B6BCA9 36% 60%,#8C9787 61% 100%);position:relative;box-shadow:0 28px 70px rgba(52,57,54,.12)}
     .orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(85,95,85,.55);border-radius:50%;inset:11%}
     .orb:after{inset:23%;border-color:rgba(243,240,232,.8)}
     .orb-center{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-style:italic;color:#465147;font-size:20px;text-align:center;z-index:1}
-    .hero-note{position:absolute;right:0;bottom:5%;background:var(--white);padding:17px 22px;max-width:205px;font-family:var(--serif);font-style:italic;font-size:16px;box-shadow:0 12px 30px rgba(52,57,54,.08)}
     section{padding:100px 0}
     .intro{background:var(--white);text-align:center}
     .intro h2{font-size:clamp(36px,4vw,52px);margin:18px 0}
     .intro p{max-width:720px;margin:0 auto;color:#646A63;font-size:16px}
+    .philosophy-copy{max-width:800px;margin:0 auto;text-align:left}
+    .philosophy-copy p{max-width:none;margin:0 0 20px;line-height:1.8}
     .intro .last{font-family:var(--serif);font-style:italic;color:var(--olive);font-size:20px;margin-top:24px}
     .offerings{padding-bottom:110px}
     .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
@@ -74,9 +75,10 @@
     .portrait-placeholder:before{content:"";width:230px;height:230px;border:1px solid rgba(243,240,232,.8);border-radius:50%;position:absolute}
     .portrait-placeholder:after{content:"";width:160px;height:160px;border:1px solid rgba(85,95,85,.6);border-radius:50%;position:absolute}
     .portrait-placeholder span{z-index:1;font-family:var(--serif);font-style:italic;color:#465147}
-    .about-copy h2{font-size:clamp(40px,4vw,55px);margin:16px 0 24px}
+    .about-copy{max-width:720px;text-align:left}
+    .about-copy h2{font-size:clamp(28px,3.8vw,46px);white-space:nowrap;letter-spacing:-.025em;margin:16px 0 24px}
+    .about-copy p{line-height:1.8;margin:0 0 18px}
     .about-copy p{color:#5F665E;margin:0 0 16px}
-    .about-sign{font-family:var(--serif);font-style:italic;color:var(--olive);font-size:21px;margin-top:25px}
     .ways{text-align:center;background:var(--white)}
     .ways h2{font-size:clamp(38px,4vw,52px);margin:15px 0 45px}
     .ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:left}
@@ -98,7 +100,7 @@
     @media(max-width:650px){
       .wrap{width:min(100% - 36px,560px)}.nav{height:70px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--ivory);padding:22px 24px 26px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
       nav.open{display:flex}.menu{display:block}.nav-cta{display:none}
-      .hero{grid-template-columns:1fr;padding:68px 0 70px;min-height:0}.hero-art{min-height:330px;margin-top:12px}.orb{width:290px}.hero-note{right:2%;bottom:0}
+      .hero{grid-template-columns:1fr;padding:68px 0 70px;min-height:0}.hero-art{min-height:330px;margin-top:12px}.orb{width:290px}
       section{padding:72px 0}.section-head{display:block}.section-head p{margin-top:18px}
       .cards{grid-template-columns:1fr}.service{grid-template-columns:.82fr 1.18fr}.visual{min-height:245px}
       .service-copy{min-height:245px;padding:23px 19px}.service-copy h3{font-size:23px}
@@ -127,15 +129,13 @@
 <main>
   <div class="wrap hero" id="home">
     <div>
-      <div class="eyebrow">A space to pause · A space to feel · A space to reconnect</div>
       <h1>A space to pause.<br>A space to feel.<br>A space to <em>reconnect.</em></h1>
       <p class="hero-copy">You don't have to arrive with all the answers. Just come as you are, and find a little room to pause, feel and explore what's happening within.</p>
       <a class="button" href="#spaces">EXPLORE YOUR SPACE&nbsp; ↗</a>
-      <div class="micro">ONLINE &amp; IN-PERSON EXPERIENCES&nbsp; · &nbsp;INDIA &amp; BEYOND</div>
+      <div class="micro">ONLINE SESSIONS WORLDWIDE&nbsp; · &nbsp;IN-PERSON EXPERIENCES IN SELECT LOCATIONS</div>
     </div>
     <div class="hero-art" aria-label="Abstract concentric forms representing an inward journey">
       <div class="orb"><div class="orb-center">A little space<br>to come back<br>to yourself</div></div>
-      <div class="hero-note">The journey inward can begin with a single moment.</div>
     </div>
   </div>
 
@@ -145,12 +145,10 @@
       <h2>It begins <em>with you.</em></h2>
       <div class="philosophy-copy">
         <p>Life is a collection of experiences, emotions, relationships and moments that shape us in ways we may not always recognise. Some bring joy and fulfilment, others leave us with questions, and many invite us to pause and look within.</p>
-        <p>We often find ourselves looking for answers, trying to figure things out or seeking ways to change what isn't working.</p>
-        <p>But what if there's more to the journey than finding answers?</p>
+        <p>We often find ourselves looking for answers, trying to figure things out or seeking ways to change what isn't working. But what if there's more to the journey than finding answers?</p>
         <p>What if it's also about understanding what you're feeling, making sense of your experiences, recognising the patterns and perspectives you carry, and discovering new ways of relating to yourself and the world around you?</p>
         <p>At Connect Within You, we believe that every person has their own story, their own pace and their own way of navigating life. You don't have to arrive with a plan, have all the answers or even know what you're looking for.</p>
-        <p>It's about having the space to pause, feel, express, explore and discover what feels meaningful to you.</p>
-        <p class="last">Because sometimes, a shift begins with simply allowing yourself the space to see things differently and embrace possibilities you may not have considered before.</p>
+        <p>It's about having the space to pause, feel, express, and make sense of what feels meaningful to you.</p>
       </div>
     </div>
   </section>
@@ -196,8 +194,7 @@
         <p>My desire to help people understand themselves, navigate what they're going through, and perhaps, in time, find their own space to heal is another important part of what led me here.</p>
         <p>With a Master's degree in Psychology and a deeper understanding of Transformation Coaching, I bring together psychological understanding, attentive listening and an openness to exploring what lies beneath the surface.</p>
         <p>Through Connect Within You, I have created a space where you can feel heard, be yourself, explore what matters to you, and discover what feels meaningful at your own pace.</p>
-        <div class="about-sign">Because I believe that sometimes, the most meaningful connection begins when we turn our awareness inward.</div>
-      </div>      </div>
+      </div>
     </div>
   </section>
 
@@ -207,7 +204,7 @@
       <h2>Meet yourself <em>where you are.</em></h2>
       <div class="ways-grid">
         <div class="way"><h3>One-to-one sessions</h3><p>Listening-led conversations and coaching spaces to explore what matters to you, online or in person.</p></div>
-        <div class="way"><h3>Online experiences</h3><p>Connect from wherever you are, with online one-to-one sessions available in India and beyond.</p></div>
+        <div class="way"><h3>Online experiences</h3><p>Connect from wherever you are, with online one-to-one sessions available worldwide.</p></div>
         <div class="way"><h3>In-person & group spaces</h3><p>Sound experiences, group circles, workshops and shared moments of reflection and connection.</p></div>
       </div>
     </div>
@@ -217,9 +214,9 @@
     <div class="wrap">
       <div class="eyebrow">A first connection · Optional</div>
       <h2>Perhaps this is where you begin.</h2>
-      <p>Come as you are. You don't have to know exactly what you need or have a plan for what comes next. We can begin with a simple conversation, at your pace, with no pressure and no expectations.</p>
-      <p style="font-size:13px;opacity:.9;margin-bottom:24px">An optional 15-minute online conversation, at no cost.</p>
-      <a class="button" href="#home">COME AS YOU ARE&nbsp; ↑</a>
+      <p>If it feels helpful, we can begin with an optional 15-minute online conversation, at no cost. It is simply a chance to connect, understand what brings you here, and explore what feels right.</p>
+      <p>This is entirely optional. If you already know what you're looking for, you're welcome to explore the offerings and book or get in touch directly.</p>
+      <a class="button" href="#spaces">EXPLORE THE OFFERINGS&nbsp; ↗</a>
     </div>
   </section>
 </main>
