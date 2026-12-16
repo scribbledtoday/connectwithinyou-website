@@ -66,13 +66,13 @@
     .section-head p{max-width:380px;color:#697067;margin:4px 0 0;text-align:left}
     .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
     .service{background:var(--white);display:grid;grid-template-columns:.82fr 1.18fr;min-height:260px;overflow:hidden}
-    .visual{min-height:100%;position:relative;display:grid;place-items:center;background:linear-gradient(145deg,#D8DCCF,#A4AA96)}
+    .visual{min-height:260px;position:relative;display:flex;align-items:center;justify-content:center;padding:12px;background:linear-gradient(145deg,#D8DCCF,#A4AA96)}
     .visual.sound{background:linear-gradient(145deg,#D9C8B6,#A4AA96)}
     .visual.coach{background:linear-gradient(145deg,#E7E2D7,#B9BDAF)}
     .visual.gather{background:linear-gradient(145deg,#C9CDBD,#9DA895)}
-    .visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(85,95,85,.48);border-radius:50%;width:125px;height:125px}
-    .visual:after{width:82px;height:82px;border-color:rgba(243,240,232,.85)}
-    .visual span{z-index:1;font-family:var(--serif);font-style:italic;color:#465147;font-size:14px}
+    .visual img{display:block;width:100%;height:100%;max-height:300px;object-fit:contain}
+    
+    
     .service-copy{padding:30px 30px 26px;display:flex;flex-direction:column;align-items:flex-start}
     .service-copy small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive)}
     .service-copy h3{font-size:27px;margin:12px 0}
@@ -156,19 +156,19 @@
       </div>
       <div class="cards">
         <article class="service">
-          <div class="visual"><span>A listening space</span></div>
+          <div class="visual"><img src="images/talk.webp" alt="A thoughtful one-to-one listening conversation" loading="lazy"></div>
           <div class="service-copy"><small>One-to-one · Online &amp; in-person</small><h3>Talk &amp; Be Heard</h3><p>A one-to-one space for attentive listening and expression. Sometimes being heard is all you need; there is no pressure to go further.</p><a class="text-link" href="offerings.html#talk-be-heard">EXPLORE THIS SPACE&nbsp; ↗</a></div>
         </article>
         <article class="service">
-          <div class="visual coach"><span>An inward journey</span></div>
+          <div class="visual coach"><img src="images/discover.webp" alt="A one-to-one conversation exploring personal experiences" loading="lazy"></div>
           <div class="service-copy"><small>Transformation Coaching</small><div class="service-subpath"><h4>Discover &amp; Transform</h4><p>Explore the beliefs and patterns that shape how you see yourself, relate to others and navigate life. Understand what's beneath the surface and discover new ways of seeing things and moving forward.</p></div><div class="service-subpath"><h4>Leadership Coaching</h4><p>Explore what shapes your approach to leadership and how your beliefs and perspectives influence your decisions and relationships. Become more aware of your blind spots and discover new possibilities in how you lead.</p></div><a class="text-link" href="offerings.html#transformation-coaching">EXPLORE THIS SPACE&nbsp; ↗</a></div>
         </article>
         <article class="service">
-          <div class="visual sound"><span>Room for stillness</span></div>
+          <div class="visual sound"><img src="images/pause.webp" alt="A sound experience with handpan and gong" loading="lazy"></div>
           <div class="service-copy"><small>Individual &amp; group sound experiences</small><h3>Pause &amp; Heal</h3><p>An invitation to slow down, step away from everyday noise and reconnect through resonant sounds, stillness and immersive listening, individually or in a group.</p><a class="text-link" href="offerings.html#pause-and-heal">EXPLORE THIS SPACE&nbsp; ↗</a></div>
         </article>
         <article class="service">
-          <div class="visual gather"><span>Shared experiences</span></div>
+          <div class="visual gather"><img src="images/groups.webp" alt="Group conversations, workshops and shared experiences" loading="lazy"></div>
           <div class="service-copy"><small>Circles · Workshops · Gatherings</small><h3>Come Together</h3><p>Group coaching, facilitated circles, workshops and wellbeing experiences for collective exploration, learning, connection and growth.</p><a class="text-link" href="offerings.html#come-together">EXPLORE THIS SPACE&nbsp; ↗</a></div>
         </article>
       </div>
